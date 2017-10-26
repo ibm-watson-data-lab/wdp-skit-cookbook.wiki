@@ -1,15 +1,14 @@
 ## Setup
 
+The starter kit illustrates how to access data from data services connections and data files that reside in a DSX project.
+
 * Log in to [Data Science Experience](http://datascience.ibm.com/analytics) (or sign up).
-
-This demo utilizes two data services: Cloudant NoSQL DB and Db2 Warehouse.
-
-* Provison a Cloudant NoSQL DB service instance.
+* Provison a Cloudant NoSQL DB service instance if you you don't have one yet.
   * Click **Data Services** > **Services**.
   * Click  **Create new**, select **Cloudant NoSQL DB** and choose the **Lite** plan, which is free.
   * Confirm your selection. The service is provisioned.
   * TODO create a database TODO
-* Provison a Db2 Warehouse service instance.
+* Provison a Db2 Warehouse service instance if you you don't have one yet.
   * Click **Data Services** > **Services**.
   * Click **Create new**, select **Db2 Warehouse on Cloud** and choose the **Entry** plan, which is free for data storage less than 1GB.
   * Confirm your selection. The service is provisioned.
@@ -29,7 +28,7 @@ Next add connections to the Cloudant database and the DB2 Warehouse database.
     * Click **New data asset** and select the **Connections** tab.
     * Click **Create connection**.
     * Enter a connection name, such as **my nosql database**.
-    * Pick **Data Service** as _Service category_ and select the **Cloudant NoSQL** as the _Service instance_.
+    * Pick **Data Service** as _Service category_ and select the **Cloudant NoSQL DB** as the _Service instance_.
     * Click **Create**. The new connection is displayed in the _Data assets_ category.
    
   * Create a Db2 Warehouse connection
@@ -39,9 +38,12 @@ Next add connections to the Cloudant database and the DB2 Warehouse database.
     * Pick **Data Service** as _Service category_, select **Db2 Warehouse on Cloud** as the _Service instance_ and **BLUDB** as _Database_.
     * Click **Create**. The new connection is displayed in the _Data assets_ category.
   
-Next add a data file to the project.
+Next, add a data file to the project.
 
   * Upload a data file
-   * Download [this csv file](https://raw.githubusercontent.com/ibm-watson-data-lab/wdp-skit-cookbook/master/SETUP/sample_csv_file.csv) to your local machine (if you don't have a one already).
+   * Download [this csv file](https://raw.githubusercontent.com/ibm-watson-data-lab/wdp-skit-cookbook/master/SETUP/sample_csv_file.csv) to your local machine (or use any other csv file you might already have).
    * Click **New data asset** and select the **Files** tab.
-   * Browse to the downloaded file and add it.
+   * Browse to the downloaded file and add it to your project.
+
+Your project should now contain three data assets: a csv file, a connection to a Cloudant NoSQL database and a connection to a Db2 Warehouse on Cloud database.
+
