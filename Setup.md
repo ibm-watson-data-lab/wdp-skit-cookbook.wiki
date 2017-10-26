@@ -1,26 +1,31 @@
-## Setup
+### Introduction
 
-The starter kit illustrates how to access data from data services connections and data files that reside in a DSX project.
+The introductory starter kit outlines how to programmatically access Watson Data Platform data assets, such as connections to data services (represented in the scenario by Cloudant and Db2 Warehouse) and data files. 
+
+ [[img/overview.png]]
+
+Complete the following steps to set up your Cloud environment for the starter kit.
 
  * Log in to [Data Science Experience](http://datascience.ibm.com/analytics) (or sign up).
-
 
 ### Provision data catalog and data services
 * Provision a Data Catalog service
   * [Open the Bluemix catalog in a new browser window and provision a Data Catalog](https://console.stage1.bluemix.net/catalog/services/data-catalog) (it's free!)
-  * Close the browser window
+  * Close the browser window.
+  * Switch back to [Data Science Experience](http://datascience.ibm.com/analytics).
 
-
-
-* Provision a Cloudant NoSQL DB service instance if you you don't have one yet.
+* Provision a Cloudant NoSQL DB service instance. If you already have an instance in Bluemix skip this step.
   * Click **Data Services** > **Services**.
   * Click  **Create new**, select **Cloudant NoSQL DB** and choose the **Lite** plan, which is free.
   * Confirm your selection. The service is provisioned.
   * TODO create a database TODO
-* Provision a Db2 Warehouse service instance if you you don't have one yet.
+
+* Provision a Db2 Warehouse service instance. If you already have an instance in Bluemix skip this step.
   * Click **Data Services** > **Services**.
   * Click **Create new**, select **Db2 Warehouse on Cloud** and choose the **Entry** plan, which is free for data storage less than 1GB.
   * Confirm your selection. The service is provisioned.
+
+***
 
 ### Create a project and add data assets
 
