@@ -2,13 +2,22 @@
 
 The starter kit illustrates how to access data from data services connections and data files that reside in a DSX project.
 
-* Log in to [Data Science Experience](http://datascience.ibm.com/analytics) (or sign up).
-* Provison a Cloudant NoSQL DB service instance if you you don't have one yet.
+ * Log in to [Data Science Experience](http://datascience.ibm.com/analytics) (or sign up).
+
+
+### Provision data catalog and data services
+* Provision a Data Catalog service
+  * [Open the Bluemix catalog in a new browser window and provision a Data Catalog](https://console.stage1.bluemix.net/catalog/services/data-catalog) (it's free!)
+  * Close the browser window
+
+
+
+* Provision a Cloudant NoSQL DB service instance if you you don't have one yet.
   * Click **Data Services** > **Services**.
   * Click  **Create new**, select **Cloudant NoSQL DB** and choose the **Lite** plan, which is free.
   * Confirm your selection. The service is provisioned.
   * TODO create a database TODO
-* Provison a Db2 Warehouse service instance if you you don't have one yet.
+* Provision a Db2 Warehouse service instance if you you don't have one yet.
   * Click **Data Services** > **Services**.
   * Click **Create new**, select **Db2 Warehouse on Cloud** and choose the **Entry** plan, which is free for data storage less than 1GB.
   * Confirm your selection. The service is provisioned.
@@ -17,7 +26,7 @@ The starter kit illustrates how to access data from data services connections an
 
 A project organizes resources, such as data assets and notebooks.
 
-* Create a project.
+#### Create a project
   * Select **Projects** > **View All Projects**.
   * Click **New project**.
   * Enter project name **data access demo** and choose **Cloud Object Storage (Beta)** as _Storage type_.
@@ -25,7 +34,10 @@ A project organizes resources, such as data assets and notebooks.
 
   [[img/create_project.png]]
 
-Next, add connections to the Cloudant database and the DB2 Warehouse database to the project.
+#### Add database connections to the project
+
+A connection provides access to data that's stored in the cloud or on-premise.
+
   * Select the **Assets** tab.
   * Create a Cloudant connection
     * Select **Add to project** and select **Connection** from the drop-down.
@@ -40,9 +52,11 @@ Next, add connections to the Cloudant database and the DB2 Warehouse database to
     * Choose Db2 Warehouse from the list of existing services.
     * Click **Create**. The new connection is displayed under _Data assets_.
 
-   [[img/connection_2_created.png]]
+   [[img/connections_created.png]]
   
-Next, add a data file to the project.
+#### Add a data file to the project
+
+Data files can be shared by adding them to a project.
 
   * Upload a data file
    * Download [this csv file](https://raw.githubusercontent.com/ibm-watson-data-lab/wdp-skit-cookbook/master/SETUP/sample_csv_file.csv) to your local machine (or use any other csv file you might already have).
@@ -51,7 +65,7 @@ Next, add a data file to the project.
 
    [[img/file_uploaded.png]]
 
-The data file is now stored in Cloud Object Storage and can be accessed by all collaborators.
+The data file is now stored in Cloud Object Storage and can be loaded into notebooks or applications.
 
 Your project should now contain three data assets: 
  * a csv file, 
