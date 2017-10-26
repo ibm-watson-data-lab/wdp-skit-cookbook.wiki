@@ -23,7 +23,7 @@ A project organizes resources, such as data assets and notebooks.
   * Enter project name **data access demo** and choose **Cloud Object Storage (Beta)** as _Storage type_.
   * Click **Create**.
 
-  ![img/create_project.png]
+  [[img/create_project.png]]
 
 Next, add connections to the Cloudant database and the DB2 Warehouse database to the project.
   * Select the **Assets** tab.
@@ -33,14 +33,14 @@ Next, add connections to the Cloudant database and the DB2 Warehouse database to
       ![img/new_connection_wizard.png]
     * Click **Create**. The new connection is displayed under _Data assets_.
 
-   ![img/connection_1_created.png]
+   [[img/connection_1_created.png]]
    
   * Create a Db2 Warehouse connection
     * Select **Add to project** and select **Connection** from the drop-down.
     * Choose Db2 Warehouse from the list of existing services.
     * Click **Create**. The new connection is displayed under _Data assets_.
 
-   ![img/connection_2_created.png]
+   [[img/connection_2_created.png]]
   
 Next, add a data file to the project.
 
@@ -49,7 +49,7 @@ Next, add a data file to the project.
    * Select **Add to project** and select **Data asset** from the drop-down.   
    * In the **Files** tab browse to the downloaded file and add it to your project.
 
-   ![img/file_uploaded.png]
+   [[img/file_uploaded.png]]
 
 The data file is now stored in Cloud Object Storage and can be accessed by all collaborators.
 
@@ -58,4 +58,4 @@ Your project should now contain three data assets:
  * a connection to a Cloudant NoSQL database, and 
  * a connection to a Db2 Warehouse on Cloud database.
 
-  ![img/asset_setup_complete.png]
+  [[img/asset_setup_complete.png]]
