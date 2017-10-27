@@ -16,14 +16,31 @@ Complete the following steps to set up your Cloud environment for the starter ki
 
 * Provision a Cloudant NoSQL DB service instance. If you already have an instance in Bluemix skip this step.
   * Click **Data Services** > **Services**.
+
+    [[img/data_services_services_menu.png]]
   * Click  **Create new**, select **Cloudant NoSQL DB** and choose the **Lite** plan, which is free.
   * Confirm your selection. The service is provisioned.
-  * TODO create a database TODO
+  * Create an empty database
+    * Click on **...** to open the action menu and select **Manage on Bluemix** from the drop-down menu. 
+      
+      [[img/manage_on_bluemix.png]] 
+    * The Cloudant service page opens in a new browser window. Click **Launch**.
+
+      [[img/launch_cloudant_console.png]] 
+    * Select the _Databases_ tab on the left hand side.
+    * Click **Create Database** and enter a database name.
+
+      [[img/create_cloudant_database.png]] 
+    * Close the browser window.
 
 * Provision a Db2 Warehouse service instance. If you already have an instance in Bluemix skip this step.
   * Click **Data Services** > **Services**.
   * Click **Create new**, select **Db2 Warehouse on Cloud** and choose the **Entry** plan, which is free for data storage less than 1GB.
   * Confirm your selection. The service is provisioned.
+
+    [[img/services_provisioned.png]]
+
+Next, create a project and add data assets.
 
 ***
 
@@ -35,9 +52,9 @@ A project organizes resources, such as data assets and notebooks.
   * Select **Projects** > **View All Projects**.
   * Click **New project**.
   * Enter project name **data access demo** and choose **Cloud Object Storage (Beta)** as _Storage type_.
-  * Click **Create**.
 
   [[img/create_project.png]]
+  * Click **Create**.
 
 #### Add database connections to the project
 
@@ -47,7 +64,8 @@ A connection provides access to data that's stored in the cloud or on-premise.
   * Create a Cloudant connection
     * Select **Add to project** and select **Connection** from the drop-down.
     * Choose Cloudant from the list of existing services.
-      ![img/new_connection_wizard.png]
+
+      [[img/new_connection_wizard.png]]
     * Click **Create**. The new connection is displayed under _Data assets_.
 
    [[img/connection_1_created.png]]
