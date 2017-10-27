@@ -1,44 +1,28 @@
 ### Introduction
 
-The introductory starter kit outlines how to programmatically access Watson Data Platform data assets, such as connections to data services (represented in the scenario by Cloudant and Db2 Warehouse) and data files. 
+The introductory starter kit outlines how to programmatically access Watson Data Platform data assets, such as connections to data services (represented in the scenario by IBM Cloudant NoSQL DB and IBM Db2 Warehouse on Cloud) and data files. 
 
  [[img/overview.png]]
 
-Complete the following steps to set up your Cloud environment for the starter kit.
+Complete the following steps to set up the environment.
 
  * Log in to [Data Science Experience](http://datascience.ibm.com/analytics) (or sign up).
 
-### Provision data catalog and data services
-* Provision a Data Catalog service
-  * [Open the Bluemix catalog in a new browser window and provision a Data Catalog](https://console.stage1.bluemix.net/catalog/services/data-catalog) (it's free!)
-  * Close the browser window.
-  * Switch back to [Data Science Experience](http://datascience.ibm.com/analytics).
-
-* Provision a Cloudant NoSQL DB service instance. If you already have an instance in Bluemix skip this step.
-  * Click **Data Services** > **Services**.
-
-    [[img/data_services_services_menu.png]]
-  * Click  **Create new**, select **Cloudant NoSQL DB** and choose the **Lite** plan, which is free.
-  * Confirm your selection. The service is provisioned.
-  * Create an empty database
-    * Click on **...** to open the action menu and select **Manage on Bluemix** from the drop-down menu. 
-      
-      [[img/manage_on_bluemix.png]] 
-    * The Cloudant service page opens in a new browser window. Click **Launch**.
-
-      [[img/launch_cloudant_console.png]] 
-    * Select the _Databases_ tab on the left hand side.
-    * Click **Create Database** and enter a database name.
-
-      [[img/create_cloudant_database.png]] 
-    * Close the browser window.
-
-* Provision a Db2 Warehouse service instance. If you already have an instance in Bluemix skip this step.
-  * Click **Data Services** > **Services**.
-  * Click **Create new**, select **Db2 Warehouse on Cloud** and choose the **Entry** plan, which is free for data storage less than 1GB.
-  * Confirm your selection. The service is provisioned.
-
-    [[img/services_provisioned.png]]
+### Add a data catalog and data services
+1. Add a Data Catalog
+   1. Click on the avatar icon on the upper right hand side (it displays your initials by default.)
+   1. From the menu select **Add Other Apps** and add a Data
+1. Provision a Cloudant service instance. If you already have an instance in IBM Cloud skip this step.
+   1. Open the services page by choosing **Services** from **Data Services** menu.
+   1. Provision a free **Cloudant NoSQL DB** service instance using the **Lite** plan.
+   1. Create an empty database in this instance.
+     1. Open the Cloudant service page by choosing the **Manage on Bluemix** action. 
+     1. Launch the Cloudant web console.
+     1. In the new browser window select the _Databases_ tab on the left hand side and create a database using any name.
+     1. Close the Cloudant web console browser window.
+1. Provision a Db2 Warehouse on Cloud service instance. If you already have an instance in IBM Cloud skip this step.
+  1. Open the services page by choosing **Services** from **Data Services** menu.
+  1. Provision a free **Db2 Warehouse on Cloud** service instance using the **Entry** plan. (This service is free for data storage less than 1GB.)
 
 Next, create a project and add data assets.
 
@@ -49,21 +33,15 @@ Next, create a project and add data assets.
 A project organizes resources, such as data assets and notebooks.
 
 #### Create a project
-  * Select **Projects** > **View All Projects**.
-  * Click **New project**.
-  * Enter project name **data access demo** and choose **Cloud Object Storage (Beta)** as _Storage type_.
-
-  [[img/create_project.png]]
-  * Click **Create**.
+  1. Open the projects view by choosing **View All Projects** from the **Projects** menu.
+  1. Create a new project named **data access demo** and choose **Cloud Object Storage (Beta)** as _Storage type_.
 
 #### Add database connections to the project
 
 A connection provides access to data that's stored in the cloud or on-premise.
 
-  * On the project page select the **Assets** tab.
-      
-    [[img/add_to_project.png]]
-  * Create a Cloudant connection
+  1. On the _data access demo_ project page select the **Assets** tab.
+  1. Create a Cloudant connection
     * Select **Add to project** and select **Connection** from the drop-down.
     * Choose Cloudant from the list of existing services.
 
