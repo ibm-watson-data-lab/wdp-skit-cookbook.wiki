@@ -21,8 +21,8 @@ Complete the following steps to set up the environment.
      1. In the new browser window select the _Databases_ tab on the left hand side and create a database using any name.
      1. Close the Cloudant web console browser window.
 1. Provision a Db2 Warehouse on Cloud service instance. If you already have an instance in IBM Cloud skip this step.
-  1. Open the services page by choosing **Services** from **Data Services** menu.
-  1. Provision a free **Db2 Warehouse on Cloud** service instance using the **Entry** plan. (This service is free for data storage less than 1GB.)
+   1. Open the services page by choosing **Services** from **Data Services** menu.
+   1. Provision a free **Db2 Warehouse on Cloud** service instance using the **Entry** plan. (This service is free for data storage less than 1GB.)
 
 Next, create a project and add data assets.
 
@@ -43,24 +43,24 @@ A connection provides access to data that's stored in the cloud or on-premise.
   1. On the _data access demo_ project page select the **Assets** tab.
   1. Create a Cloudant connection
        1. Choose **Connection** from the **Add to project** menu.
-       1. Select the Cloudant connection.   
+       1. In the _New connection_ page select the Cloudant service instance you've provisioned. 
+
+       [[img/new_connection_wizard.png]]
+  
   1. Create a Db2 Warehouse on Cloud connection
        1. Choose **Connection** from the **Add to project** menu.
-       1. Select the Db2 Warehouse on Cloud connection.   
+       1. Select the Db2 Warehouse on Cloud service instance you've provisioned.
+  
   The two connections are displayed under _Data assets_.
-
-   [[img/connections_defined.png]]
+  [[img/connections_defined.png]]
   
 #### Add a data file to the project
 
 Data files can be shared by adding them to a project.
 
-  * Upload a data file
-   * Download [this csv file](https://raw.githubusercontent.com/ibm-watson-data-lab/wdp-skit-cookbook/master/SETUP/sample_csv_file.csv) to your local machine (or use any other csv file you might already have).
-   * Select **Add to project** and select **Data asset** from the drop-down.   
-   * In the **Files** tab browse to the downloaded file and add it to your project.
-
-   [[img/file_uploaded.png]]
+   1. Download [this csv file](https://raw.githubusercontent.com/ibm-watson-data-lab/wdp-skit-cookbook/master/SETUP/sample_csv_file.csv) to your local machine (or use any other csv file you might already have).
+   1. Open the file upload panel by choosing **Data asset** from the **Add to project** menu.
+   1. Add the downloaded csv file (or your own) to the project.
 
 The data file is now stored in Cloud Object Storage and can be loaded into notebooks or applications.
 
