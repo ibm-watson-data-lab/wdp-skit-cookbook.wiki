@@ -42,20 +42,14 @@ A connection provides access to data that's stored in the cloud or on-premise.
 
   1. On the _data access demo_ project page select the **Assets** tab.
   1. Create a Cloudant connection
-    * Select **Add to project** and select **Connection** from the drop-down.
-    * Choose Cloudant from the list of existing services.
+       1. Choose **Connection** from the **Add to project** menu.
+       1. Select the Cloudant connection.   
+  1. Create a Db2 Warehouse on Cloud connection
+       1. Choose **Connection** from the **Add to project** menu.
+       1. Select the Db2 Warehouse on Cloud connection.   
+  The two connections are displayed under _Data assets_.
 
-      [[img/new_connection_wizard.png]]
-    * Click **Create**. The new connection is displayed under _Data assets_.
-
-    [[img/connection_1_created.png]]
-   
-  * Create a Db2 Warehouse connection
-    * Select **Add to project** and select **Connection** from the drop-down.
-    * Choose Db2 Warehouse from the list of existing services.
-    * Click **Create**. The new connection is displayed under _Data assets_.
-
-   [[img/connections_created.png]]
+   [[img/connections_defined.png]]
   
 #### Add a data file to the project
 
