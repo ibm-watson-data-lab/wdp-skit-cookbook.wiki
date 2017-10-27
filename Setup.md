@@ -60,7 +60,9 @@ A project organizes resources, such as data assets and notebooks.
 
 A connection provides access to data that's stored in the cloud or on-premise.
 
-  * Select the **Assets** tab.
+  * On the project page select the **Assets** tab.
+      
+    [[img/add_to_project.png]]
   * Create a Cloudant connection
     * Select **Add to project** and select **Connection** from the drop-down.
     * Choose Cloudant from the list of existing services.
@@ -68,7 +70,7 @@ A connection provides access to data that's stored in the cloud or on-premise.
       [[img/new_connection_wizard.png]]
     * Click **Create**. The new connection is displayed under _Data assets_.
 
-   [[img/connection_1_created.png]]
+    [[img/connection_1_created.png]]
    
   * Create a Db2 Warehouse connection
     * Select **Add to project** and select **Connection** from the drop-down.
