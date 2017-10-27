@@ -51,7 +51,7 @@ A connection provides access to data that's stored in the cloud or on-premise.
        1. Choose **Connection** from the **Add to project** menu.
        1. Select the Db2 Warehouse on Cloud service instance you've provisioned.
   
-  The two connections are displayed under _Data assets_.
+  The two database connections are displayed under _Data assets_.
   [[img/connections_defined.png]]
   
 #### Add a data file to the project
